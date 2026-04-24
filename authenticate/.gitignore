@@ -1,0 +1,4 @@
+# gitignore lists files and directories that should be ignored by git. This means that any changes to these files will not be tracked by git, and they will not be included in commits. This is useful for files that are generated during development, such as log files, build artifacts, or temporary files. It can also be used to ignore sensitive information, such as API keys or passwords, that should not be shared in a public repository.   
+# The .gitignore file is typically placed in the root directory of a git repository, and it can contain patterns that match the files and directories to be ignored. For example, you can use wildcards to ignore all files with a certain extension, or you can specify specific file names or directories to ignore.
+# In the context of the authenticate project, the .gitignore file is used to ignore files and directories that are not relevant to the project or that should not be included in version control. This
+.streamlit/

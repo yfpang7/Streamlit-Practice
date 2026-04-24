@@ -1,0 +1,11 @@
+cookie:
+  expiry_days: 30
+  key: cookie_signature_key
+  name: cookie_name
+credentials:
+  usernames:
+    jsmith:
+      email: jsmith@gmail.com
+      failed_login_attempts: 0
+      name: John Smith
+      password: $2b$12$TBtzSWwhqIyfkeFl.FPjIe2Nk9BgbRsD5O9wqw97.eqhZFMK54B6u
